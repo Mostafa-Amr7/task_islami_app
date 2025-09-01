@@ -12,10 +12,10 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: ThemeData(brightness: Brightness.dark),
-      initialRoute: AppRoutes.introRouteName,
+      initialRoute: AppRoutes.homeRouteName,
 
       routes: {
-        AppRoutes.introRouteName: (context) => introScreen(),
+        // AppRoutes.introRouteName: (context) => introScreen(),
         AppRoutes.homeRouteName: (context) => homeScreen(),
       },
     );
